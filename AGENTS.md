@@ -1,5 +1,7 @@
 # Engineering Guidelines — `rivendell-forge-mf-commerce`
 
+> **Status: Go + WASM CRUD Frozen (Maintenance-Only)** — Per [`../rivendell-forge-docs/docs/adr/0016-standardize-mfes-on-react-retire-wasm-crud.md`](../rivendell-forge-docs/docs/adr/0016-standardize-mfes-on-react-retire-wasm-crud.md), WebAssembly is retired for CRUD UIs across The Forge of Rivendell and this remote is scheduled for a dedicated in-place rewrite to **React 19 / TypeScript (`@module-federation/vite`)** in **Slice 14** (ahead of Slice 16 Treasury / Billing). Limit Go+WASM changes here to critical bug or contract fixes; skip non-essential refactors.
+
 Commerce Microfrontend Remote (`mf_commerce`, **Go + WebAssembly**) for **The Forge of Rivendell**, routed at `/mf/commerce/*` behind the `:8080` gateway per [ADR 0013](../rivendell-forge-docs/docs/adr/0013-microfrontends-architecture.md), [Spec 007](../rivendell-forge-docs/specs/007-microfrontends.md), and [Spec 008](../rivendell-forge-docs/specs/008-commissions-service.md).
 
 ## Architectural Rules
