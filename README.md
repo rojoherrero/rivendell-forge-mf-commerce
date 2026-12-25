@@ -4,7 +4,7 @@
 
 > **Status:** Planned *(Slice 8.2 — repository bootstrapped; implementation not yet started)*
 
-Independently deployable **Go + WebAssembly** microfrontend remote (`mf_commerce`) serving the **Commissions** workflow (Slice 8.2) and future **Treasury / Billing** views (Slice 10) inside the Rivendell Forge Staff Console (`rivendell-forge-web`).
+Independently deployable **Go + WebAssembly** microfrontend remote (`mf_commerce`) serving the **Commissions** workflow (Slice 8.2) and future **Treasury / Billing** views (Slice 12) inside the Rivendell Forge Staff Console (`rivendell-forge-web`).
 
 ## Architecture & Contracts
 
