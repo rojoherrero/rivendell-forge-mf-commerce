@@ -2,7 +2,7 @@
 
 ![Go + WebAssembly](https://img.shields.io/badge/Go-WebAssembly-654FF0?logo=webassembly&logoColor=white) ![Coverage](https://img.shields.io/badge/coverage-97.3%25-brightgreen) ![Runtime](https://img.shields.io/badge/runtime-MFE%20Remote%20%C2%B7%20WASM%20Bridge-6E56CF) ![License](https://img.shields.io/badge/license-MIT-blue)
 
-Independently deployable **Go 1.27 + WebAssembly** microfrontend remote (`mf_commerce`) serving the **Commissions** workflow (Slice 8.2) and future **Treasury / Billing** views (Slice 12) inside the Rivendell Forge Staff Console (`rivendell-forge-web`).
+Independently deployable **Go 1.27 + WebAssembly** microfrontend remote (`mf_commerce`) serving the **Commissions** workflow (Slice 8.2) and future **Treasury / Billing** views (Slice 17) inside the Rivendell Forge Staff Console (`rivendell-forge-web`).
 
 ## Architecture & Contracts
 
