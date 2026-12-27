@@ -6,7 +6,7 @@ Independently deployable **Go 1.27 + WebAssembly** microfrontend remote (`mf_com
 
 ## Architecture & Contracts
 
-- **MFE Architecture:** [ADR 0013](https://github.com/rojoherrero/rivendell-forge-docs/blob/main/docs/adr/0013-microfrontends-architecture.md) & [Spec 007](https://github.com/rojoherrero/rivendell-forge-docs/blob/main/specs/007-microfrontends.md)
+- **MFE Architecture:** [ADR 0013](https://github.com/rojoherrero/rivendell-forge-docs/blob/main/adr/0013-microfrontends-architecture.md) & [Spec 007](https://github.com/rojoherrero/rivendell-forge-docs/blob/main/specs/007-microfrontends.md)
 - **Domain Spec & API:** [Spec 008](https://github.com/rojoherrero/rivendell-forge-docs/blob/main/specs/008-commissions-service.md) & [openapi/commissions-v1.yaml](https://github.com/rojoherrero/rivendell-forge-docs/blob/main/openapi/commissions-v1.yaml)
 - **Host Bridge Contract:** Mounts imperatively into `rivendell-forge-web`'s `<ImperativeRemoteMount>` via `mount(container, bridge) => unmount` using `ForgeShellBridge` ([contracts/mfe/forge-shell-v1.d.ts](https://github.com/rojoherrero/rivendell-forge-docs/blob/main/contracts/mfe/forge-shell-v1.d.ts)) — zero React, zero npm dependencies, sharing the Host's single-flight `401` refresh lock, toasts, and TanStack Query cache invalidation.
 - **Runtime:** Served at `/mf/commerce/*` behind the `:8080` edge gateway on rootless Rust `joseluisq/static-web-server:3.0.0-beta.6` (`sws.toml` with `no-cache` on `/entry.js`, `immutable` + `Content-Type: application/wasm` on content-hashed `/assets/*.wasm`, `/assets/*.css`, and `/assets/wasm_exec-*.js`).

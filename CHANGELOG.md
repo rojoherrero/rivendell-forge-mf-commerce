@@ -1,4 +1,4 @@
-# Work Log — `rivendell-forge-mf-commerce`
+# Changelog — `rivendell-forge-mf-commerce`
 
 Chronological record of completed slices, refactors, verification results, and metrics for the Commerce MFE Remote (Go + WebAssembly).
 

@@ -1,5 +1,6 @@
 dist/
 coverage/
+plan/
 *.wasm
 .env
 .DS_Store
